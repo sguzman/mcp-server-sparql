@@ -17,7 +17,7 @@ Example usage for querying the Wikidata SPARQL endpoint.
 }
 ```
 
-### Tool: `query`
+### Tool: `sparql_query`
 
 Execute a SPARQL query against the configured endpoint.
 

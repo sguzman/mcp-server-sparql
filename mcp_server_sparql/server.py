@@ -54,7 +54,7 @@ Returns:
 """
 
     @mcp.tool(description=query_doc)
-    def query(query_string: str) -> Union[Dict[str, Any], List[Dict[str, Any]]]:
+    def sparql_query(query_string: str) -> Union[Dict[str, Any], List[Dict[str, Any]]]:
         return sparql_server.query(query_string)
     
     # Run the MCP server
